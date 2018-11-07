@@ -1,1 +1,1 @@
-Welcome to the allocation-modeling wiki!
+For project details please see section [Public Materials](https://github.com/ATLAS-Titan/allocation-modeling/wiki/Public-Material)

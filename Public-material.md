@@ -8,5 +8,6 @@
 1. A.Poyda, M.Titov, S.Jha, _Modeling utilization of allocation time_ // BigPanDA Technical Interchange Meeting, January 17-19, 2018 ([link](https://indico.cern.ch/event/644512/))
 
 ## Seminars
+1. M.Titov, A.Poyda, S.Jha, _BigPanDA project: modeling utilization of allocation time_ // ADC WFMS meeting, April 12, 2018 ([link](https://indico.cern.ch/event/721699/))
 1. A.Poyda, M.Titov, _Modeling utilization of allocation time (Status report)_ // BigPanDA@Titan meeting, February 26, 2018 ([link](https://indico.cern.ch/event/708831/))
 1. A.Poyda, M.Titov, S.Jha, _Modeling utilization of allocation time (Recent results of Rutgers/NRC-KI studies)_ // BigPanDA@Titan meeting, October 23, 2017 ([link](https://indico.cern.ch/event/675331/))
